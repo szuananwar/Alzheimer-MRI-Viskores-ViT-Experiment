@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.6963309914129586,
+  "accuracy_percent": 69.63309914129586,
+  "weighted_f1": 0.6916371628606127,
+  "weighted_f1_percent": 69.16371628606127,
+  "macro_auc": 0.8774434565347551,
+  "classes": [
+    "MildDemented",
+    "ModerateDemented",
+    "NonDemented",
+    "VeryMildDemented"
+  ]
+}
